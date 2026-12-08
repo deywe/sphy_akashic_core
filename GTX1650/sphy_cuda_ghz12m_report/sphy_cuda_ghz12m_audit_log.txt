@@ -1,0 +1,37 @@
+==========================================================================================
+SPHY BARE-METAL C99 + AKASHIC DIAMOND (12M GHZ / Z_300) — FORENSIC TELEMETRY AUDIT LOG
+==========================================================================================
+Audit Timestamp       : 2026-12-08 23:16:29 UTC
+Input Telemetry CSV   : /home/deywe/MEGA/Articles/Coerencia_gravitica/API_SPHY_ORACLE/C99/akashic/akashic_12M/GTX1650/sphy_cuda_ghz12m_z300_telemetry.csv
+Diagnostic Chart PNG  : /home/deywe/MEGA/Articles/Coerencia_gravitica/API_SPHY_ORACLE/C99/akashic/akashic_12M/GTX1650/sphy_cuda_ghz12m_report.png
+Manifold Topology     : 12,000,000 GHZ Qubits x 384 Sub-steps (Z_300 Folded Symmetry)
+Updates per Frame     : 4.608 Billion phase-updates/frame
+------------------------------------------------------------------------------------------
+[1] COMPUTATIONAL LATENCY & THROUGHPUT KPIs
+  Total Frames Audited       : 120
+  Avg Frame Wall Time        : 6.561 ms  (StdDev: 2.085 ms)
+  Median (P50) / P95 Latency : 6.399 ms / 9.949 ms
+  Best Frame Wall Time       : 3.730 ms  (Frame #114 -> 268.10 FPS)
+  Worst Frame Wall Time      : 11.337 ms  (Frame #003)
+  Sustained Frame Rate       : 152.41 FPS
+  Physical Qubit Rate        : 1828.90 Million GHZ qubits/s (64-bit Z_300 packed)
+  Effective Evolution Rate   : 777.901 Billion updates/s (Peak: 1235.318 B/s)
+  Harmonic Manifold Density  : 233370.33 Trillion folded states/s (Peak: 370595.40 T/s)
+------------------------------------------------------------------------------------------
+[2] GHZ ENTANGLEMENT FIDELITY & AKASHIC DIAMOND SHIELD METRICS
+  Global GHZ Fidelity F_GHZ  : 0.743884167  (StdDev: 0.174598003)
+  Global GHZ Fidelity Range  : [0.501337674, 0.999879700]
+  Transverse GHZ Coh <X^N>   : 0.487798116  (Range: [0.002705151, 0.999789202])
+  Toroidal CohZ300 Mean      : +0.000004406  (StdDev: 0.000468205)
+  Toroidal CohZ300 Range     : [-0.001001837, +0.001044038]
+  Akashic Diamond S_coh Mean : 0.999970219
+  Akashic Diamond S_coh Range: [0.999970198, 0.999970257]
+------------------------------------------------------------------------------------------
+[3] CRYPTOGRAPHIC SHA-256 LEDGER CHAIN VERIFICATION
+  Chain Status               : VERIFIED PASS
+  Valid 64-Hex Digests       : 120 / 120
+  Unique Frame Hashes        : 120 / 120
+  Consecutive Duplicates     : 0
+  Genesis Hash (Frame #001)  : 754ff1b52903683f17a08b1ee8af40f1ece85120b021c3eae752202b64e1ff00
+  Terminal Hash (Last Frame) : 1b88d7cb4b857453ba69feb9806fa495e4d9860733052861a2d0c011bda27510
+==========================================================================================
