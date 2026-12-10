@@ -130,3 +130,4 @@ python3 audit_sphy_telemetry.py sphy_baremetal_ghz12m_z300_telemetry.csv
 **Deywe Okabe**  
 *Harpia Quantum Black Swan Research*  
 December 2026
+See More and simulate https://harpia.cloud-ip.cc/api/akashic_v1/
